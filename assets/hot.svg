@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Hot Drinks">
+  <rect width="400" height="260" fill="#4b2e22"/>
+  <ellipse cx="190" cy="115" rx="70" ry="22" fill="#f4dfc5"/><rect x="120" y="110" width="140" height="95" rx="18" fill="#f4dfc5"/><ellipse cx="135" cy="113" rx="8" ry="35" fill="none" stroke="#f4dfc5" stroke-width="12"/><path d="M155 75 C140 55 170 45 155 25 M195 75 C180 55 210 45 195 25 M230 75 C215 55 245 45 230 25" fill="none" stroke="#f4dfc5" stroke-width="8" stroke-linecap="round"/>
+  <text x="200" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#fff8ee">Hot Drinks</text>
+</svg>
