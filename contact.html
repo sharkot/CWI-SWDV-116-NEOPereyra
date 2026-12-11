@@ -1,36 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Neo's Car Rentals Contact">
-    <title>Neo's Car Rentals Contact</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact After Class Coffee.">
+  <title>After Class Coffee | Contact</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-    <header class="site-header">
-        <h1><a href="index.html">Neo's Car Rentals</a></h1>
+<header class="site-header">
+  <a class="logo" href="index.html">After Class Coffee</a>
+  <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav id="mainNav">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
 
-        <button class="menu-toggle" type="button" onclick="toggleMenu()" aria-label="Toggle menu">
-            <i class="fa fa-bars"></i>
-        </button>
+<main class="page-main">
+  <section class="page-heading">
+    <p class="eyebrow">Say what's up</p>
+    <h1>Contact Us</h1>
+    <p>Questions, feedback, or just wanna tell us your drink was fire? Send it.</p>
+  </section>
 
-        <nav id="navMenu" class="nav-links">
-            <a href="index.html"><i class="fa fa-home"></i> Home</a>
-            <a href="cars.html"><i class="fa fa-car"></i> Cars</a>
-            <a href="testimonials.html"><i class="fa fa-comments"></i> Testimonials</a>
-            <a href="about.html"><i class="fa fa-info-circle"></i> About</a>
-            <a href="contact.html"><i class="fa fa-envelope"></i> Contact</a>
-        </nav>
-    </header>
+  <section class="contact-wrap" id="contactWrap">
+    <form id="contactForm" novalidate>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required>
 
-    <main>
-        <p>Contact Us</p>
-    </main>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
 
-    <script src="script.js"></script>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="7" required></textarea>
+
+      <button class="button" type="submit">Send</button>
+    </form>
+
+    <div class="error-box" id="formErrors" aria-live="polite"></div>
+  </section>
+</main>
+
+
+<footer>
+  <p>After Class Coffee · Nampa, Idaho</p>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>

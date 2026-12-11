@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Menu for After Class Coffee.">
+  <title>After Class Coffee | Menu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html">After Class Coffee</a>
+  <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav id="mainNav">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="page-main">
+  <section class="page-heading">
+    <p class="eyebrow">Pick your fuel</p>
+    <h1>Menu</h1>
+    <p>Filter it if you already know what you want.</p>
+  </section>
+
+  <section class="filters" aria-label="Menu filters">
+    <button class="filter-button active" data-filter="all" type="button">All</button>
+    <button class="filter-button" data-filter="hot" type="button">Hot Drinks</button>
+    <button class="filter-button" data-filter="cold" type="button">Cold Drinks</button>
+    <button class="filter-button" data-filter="pastry" type="button">Pastries</button>
+    <button class="filter-button" data-filter="sandwich" type="button">Sandwiches</button>
+  </section>
+
+  <section class="menu-grid" id="menuGrid">
+
+      <article class="menu-card" data-category="hot">
+        <img src="assets/hot.svg" alt="Cinnamon Latte">
+        <div class="menu-card-body">
+          <h3>Cinnamon Latte</h3>
+          <p>Espresso, steamed milk, cinnamon and brown sugar.</p>
+          <div class="card-bottom">
+            <span>$5.25</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="hot">
+        <img src="assets/hot.svg" alt="Mocha">
+        <div class="menu-card-body">
+          <h3>Mocha</h3>
+          <p>Espresso, chocolate and steamed milk.</p>
+          <div class="card-bottom">
+            <span>$5.50</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="hot">
+        <img src="assets/hot.svg" alt="Vanilla Cappuccino">
+        <div class="menu-card-body">
+          <h3>Vanilla Cappuccino</h3>
+          <p>Espresso, vanilla and extra foamy milk.</p>
+          <div class="card-bottom">
+            <span>$4.95</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="hot">
+        <img src="assets/hot.svg" alt="Americano">
+        <div class="menu-card-body">
+          <h3>Americano</h3>
+          <p>Espresso with hot water. Simple and strong.</p>
+          <div class="card-bottom">
+            <span>$3.75</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="cold">
+        <img src="assets/cold.svg" alt="Iced Caramel Latte">
+        <div class="menu-card-body">
+          <h3>Iced Caramel Latte</h3>
+          <p>Espresso, milk and caramel over ice.</p>
+          <div class="card-bottom">
+            <span>$5.50</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="cold">
+        <img src="assets/cold.svg" alt="Cold Brew">
+        <div class="menu-card-body">
+          <h3>Cold Brew</h3>
+          <p>Slow-steeped coffee served over ice.</p>
+          <div class="card-bottom">
+            <span>$4.50</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="cold">
+        <img src="assets/cold.svg" alt="Iced Matcha">
+        <div class="menu-card-body">
+          <h3>Iced Matcha</h3>
+          <p>Matcha, milk and a little vanilla.</p>
+          <div class="card-bottom">
+            <span>$5.25</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="cold">
+        <img src="assets/cold.svg" alt="Strawberry Refresher">
+        <div class="menu-card-body">
+          <h3>Strawberry Refresher</h3>
+          <p>Strawberry, citrus and sparkling water.</p>
+          <div class="card-bottom">
+            <span>$4.75</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="pastry">
+        <img src="assets/pastry.svg" alt="Chocolate Croissant">
+        <div class="menu-card-body">
+          <h3>Chocolate Croissant</h3>
+          <p>Flaky croissant filled with dark chocolate.</p>
+          <div class="card-bottom">
+            <span>$3.95</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="pastry">
+        <img src="assets/pastry.svg" alt="Blueberry Muffin">
+        <div class="menu-card-body">
+          <h3>Blueberry Muffin</h3>
+          <p>Soft muffin packed with blueberries.</p>
+          <div class="card-bottom">
+            <span>$3.50</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="pastry">
+        <img src="assets/pastry.svg" alt="Cinnamon Roll">
+        <div class="menu-card-body">
+          <h3>Cinnamon Roll</h3>
+          <p>Warm cinnamon roll with vanilla icing.</p>
+          <div class="card-bottom">
+            <span>$4.25</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="pastry">
+        <img src="assets/pastry.svg" alt="Banana Bread">
+        <div class="menu-card-body">
+          <h3>Banana Bread</h3>
+          <p>Thick slice of house banana bread.</p>
+          <div class="card-bottom">
+            <span>$3.25</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="sandwich">
+        <img src="assets/sandwich.svg" alt="Breakfast Bagel">
+        <div class="menu-card-body">
+          <h3>Breakfast Bagel</h3>
+          <p>Egg, cheddar and bacon on a toasted bagel.</p>
+          <div class="card-bottom">
+            <span>$6.95</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="sandwich">
+        <img src="assets/sandwich.svg" alt="Turkey Pesto">
+        <div class="menu-card-body">
+          <h3>Turkey Pesto</h3>
+          <p>Turkey, pesto, provolone and tomato.</p>
+          <div class="card-bottom">
+            <span>$8.50</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="sandwich">
+        <img src="assets/sandwich.svg" alt="Chicken Club">
+        <div class="menu-card-body">
+          <h3>Chicken Club</h3>
+          <p>Chicken, bacon, lettuce and tomato.</p>
+          <div class="card-bottom">
+            <span>$8.95</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-category="sandwich">
+        <img src="assets/sandwich.svg" alt="Grilled Cheese">
+        <div class="menu-card-body">
+          <h3>Grilled Cheese</h3>
+          <p>Cheddar and provolone on sourdough.</p>
+          <div class="card-bottom">
+            <span>$6.50</span>
+            <button class="order-button" type="button">Order</button>
+          </div>
+        </div>
+      </article>
+  </section>
+</main>
+
+<dialog id="orderDialog">
+  <div class="dialog-content">
+    <h2 id="dialogName">Order item</h2>
+    <p id="dialogDescription"></p>
+    <p class="dialog-price" id="dialogPrice"></p>
+    <div class="dialog-buttons">
+      <button id="cancelOrder" type="button" class="secondary-button">Cancel</button>
+      <button id="confirmOrder" type="button" class="button">Confirm</button>
+    </div>
+  </div>
+</dialog>
+
+
+<footer>
+  <p>After Class Coffee · Nampa, Idaho</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

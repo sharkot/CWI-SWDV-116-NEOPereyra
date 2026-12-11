@@ -1,139 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="SWDV-116 Lab 10">
-    <title>Neo's Car Rentals</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="After Class Coffee, a fictional neighborhood coffee shop.">
+  <title>After Class Coffee | Home</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-    <section class="hero">
-    <header class="site-header">
-        <h1><a href="index.html">Neo's Car Rentals</a></h1>
+<header class="site-header">
+  <a class="logo" href="index.html">After Class Coffee</a>
+  <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav id="mainNav">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
 
-        <button class="menu-toggle" type="button" onclick="toggleMenu()" aria-label="Toggle menu">
-            <i class="fa fa-bars"></i>
-        </button>
+<main>
+  <section class="hero">
+    <video autoplay muted loop playsinline>
+      <source src="assets/coffee-hero.mp4" type="video/mp4">
+      <track src="assets/coffee-captions.vtt" kind="captions" srclang="en" label="English" default>
+      Your browser does not support video.
+    </video>
+    <div class="hero-text">
+      <p class="eyebrow">Nampa, Idaho</p>
+      <h1>Coffee for late starts + long days.</h1>
+      <p>Good drinks, good food, no weird coffee snob energy.</p>
+      <a class="button" href="menu.html">See the menu</a>
+    </div>
+  </section>
 
-        <nav id="navMenu" class="nav-links">
-            <a href="index.html"><i class="fa fa-home"></i> Home</a>
-            <a href="cars.html"><i class="fa fa-car"></i> Cars</a>
-            <a href="testimonials.html"><i class="fa fa-comments"></i> Testimonials</a>
-            <a href="about.html"><i class="fa fa-info-circle"></i> About</a>
-            <a href="contact.html"><i class="fa fa-envelope"></i> Contact</a>
-        </nav>
-    </header>
+  <section class="home-grid">
+    <article class="panel">
+      <h2>Shop Hours</h2>
+      <p>Monday - Friday: 6:30 AM - 7:00 PM</p>
+      <p>Saturday: 7:00 AM - 8:00 PM</p>
+      <p>Sunday: 8:00 AM - 5:00 PM</p>
+    </article>
 
-        <div class="hero-content">
-            <h2>Rent A Car Today</h2>
+    <article class="panel">
+      <h2>About Us</h2>
+      <p>After Class Coffee is a chill neighborhood spot made for studying, catching up with friends, or grabbing something before work. We keep the menu simple and make everything fresh.</p>
+    </article>
+  </section>
+</main>
 
-            <form class="rental-form" action="cars.html" method="GET">
-                <label for="car-type">Car Type</label>
-                <select id="car-type" name="type" required>
-                    <option value="" disabled selected>Choose a car</option>
-                    <option value="sedan">Sedan</option>
-                    <option value="suv">SUV</option>
-                    <option value="truck">Truck</option>
-                    <option value="sports">Sports Car</option>
-                </select>
 
-                <label for="pickup-date">Pickup Date</label>
-                <input type="date" id="pickup-date" name="pickup" required>
-
-                <label for="return-date">Return Date</label>
-                <input type="date" id="return-date" name="return" required>
-
-                <button type="submit">Search</button>
-            </form>
-        </div>
-    </section>
-
-    <main>
-        <section class="featured">
-            <!-- Video for the rental cars -->
-            <video autoplay muted loop playsinline controls style="max-width: 100%; width: 750px;">
-                <source src="DrivingVideo.mp4" type="video/mp4">
-                <track src="DrivingSubtitles.vtt" kind="subtitles" srclang="en" label="English" default>
-                Your browser doesn't support video.
-            </video>
-
-            <!-- Music for the page -->
-            <audio autoplay loop controls>
-                <source src="DrivingMusic.mp4" type="audio/mp4">
-                Your browser doesn't support audio.
-            </audio>
-
-            <h2>Featured Cars</h2>
-
-            <div class="car-container">
-
-                <article class="car-card">
-                    <picture>
-                        <source srcset="images/car_1-480w.webp 480w" sizes="(max-width: 600px) 100vw, 350px" type="image/webp">
-                        <img src="images/car_1.jpg" alt="Featured rental car 1">
-                    </picture>
-                    <h3>Featured Car 1</h3>
-                </article>
-
-                <article class="car-card">
-                    <picture>
-                        <source srcset="images/car_2-480w.webp 480w" sizes="(max-width: 600px) 100vw, 350px" type="image/webp">
-                        <img src="images/car_2.jpg" alt="Featured rental car 2">
-                    </picture>
-                    <h3>Featured Car 2</h3>
-                </article>
-
-                <article class="car-card">
-                    <picture>
-                        <source srcset="images/car_3-480w.webp 480w" sizes="(max-width: 600px) 100vw, 350px" type="image/webp">
-                        <img src="images/car_3.jpg" alt="Featured rental car 3">
-                    </picture>
-                    <h3>Featured Car 3</h3>
-                </article>
-
-                <article class="car-card">
-                    <picture>
-                        <source srcset="images/car_4-480w.webp 480w" sizes="(max-width: 600px) 100vw, 350px" type="image/webp">
-                        <img src="images/car_4.jpg" alt="Featured rental car 4">
-                    </picture>
-                    <h3>Featured Car 4</h3>
-                </article>
-
-                <article class="car-card">
-                    <picture>
-                        <source srcset="images/car_5-480w.webp 480w" sizes="(max-width: 600px) 100vw, 350px" type="image/webp">
-                        <img src="images/car_5.jpg" alt="Featured rental car 5">
-                    </picture>
-                    <h3>Featured Car 5</h3>
-                </article>
-
-                <article class="car-card">
-                    <picture>
-                        <source srcset="images/car_6-480w.webp 480w" sizes="(max-width: 600px) 100vw, 350px" type="image/webp">
-                        <img src="images/car_6.jpg" alt="Featured rental car 6">
-                    </picture>
-                    <h3>Featured Car 6</h3>
-                </article>
-
-                <article class="car-card">
-                    <picture>
-                        <source srcset="images/car_7-480w.webp 480w" sizes="(max-width: 600px) 100vw, 350px" type="image/webp">
-                        <img src="images/car_7.jpg" alt="Featured rental car 7">
-                    </picture>
-                    <h3>Featured Car 7</h3>
-                </article>
-
-            </div>
-        </section>
-    </main>
-
-    <script src="script.js"></script>
-    <script src="main.js"></script>
+<footer>
+  <p>After Class Coffee · Nampa, Idaho</p>
+</footer>
+<script src="script.js"></script>
 </body>
-
 </html>

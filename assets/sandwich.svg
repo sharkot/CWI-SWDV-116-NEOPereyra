@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Sandwiches">
+  <rect width="400" height="260" fill="#4b2e22"/>
+  <rect x="95" y="92" width="210" height="45" rx="10" fill="#e6b66f"/><rect x="105" y="135" width="190" height="38" rx="8" fill="#7c9b55"/><rect x="95" y="170" width="210" height="45" rx="10" fill="#e6b66f"/>
+  <text x="200" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#fff8ee">Sandwiches</text>
+</svg>
